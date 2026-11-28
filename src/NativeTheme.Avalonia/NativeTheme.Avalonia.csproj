@@ -16,7 +16,9 @@
     <PackageTags>avalonia;theme;windows;native;uxtheme;gdi;directwrite</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <Copyright>Copyright (c) 2026 NativeTheme.Avalonia contributors</Copyright>
-    <PackageProjectUrl>https://skymu.app</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/OmegaAOL/NativeTheme.Avalonia</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/OmegaAOL/NativeTheme.Avalonia</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
