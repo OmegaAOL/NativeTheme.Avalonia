@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>NativeTheme.Avalonia</AssemblyName>
+    <RootNamespace>NativeTheme.Avalonia</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>NativeTheme.Avalonia</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>NativeTheme.Avalonia contributors</Authors>
+    <Description>Avalonia styles that paint common controls with the current Windows UxTheme visual style, with an automatic DirectWrite/GDI rendering compatibility patch.</Description>
+    <PackageTags>avalonia;theme;windows;native;uxtheme;gdi;directwrite</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <Copyright>Copyright (c) 2026 NativeTheme.Avalonia contributors</Copyright>
+    <PackageProjectUrl>https://skymu.app</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.3.23" />
+    <PackageReference Include="Avalonia.Markup.Xaml.Loader" Version="11.3.23" />
+    <PackageReference Include="Avalonia.Themes.Simple" Version="11.3.23" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

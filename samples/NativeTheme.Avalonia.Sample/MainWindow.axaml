@@ -1,0 +1,53 @@
+<Window
+    x:Class="NativeTheme.Avalonia.Sample.MainWindow"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Width="520"
+    Height="460"
+    Title="NativeTheme.Avalonia sample">
+
+    <ScrollViewer>
+        <StackPanel Margin="16" Spacing="12">
+            <TextBlock Text="Theme applied in App.axaml with &lt;native:NativeTheme /&gt;" />
+
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <Button Content="Button" />
+                <Button Content="Disabled" IsEnabled="False" />
+                <CheckBox Content="CheckBox" IsChecked="True" />
+                <RadioButton Content="RadioButton" IsChecked="True" />
+            </StackPanel>
+
+            <TextBox Watermark="TextBox" Text="Hello from Windows" />
+
+            <ProgressBar Maximum="100" Value="65" />
+            <Slider Maximum="100" Value="40" />
+
+            <ComboBox SelectedIndex="0">
+                <ComboBoxItem>First item</ComboBoxItem>
+                <ComboBoxItem>Second item</ComboBoxItem>
+                <ComboBoxItem>Third item</ComboBoxItem>
+            </ComboBox>
+
+            <TabControl>
+                <TabItem Header="First">
+                    <TextBlock Text="Native tab page" Margin="8" />
+                </TabItem>
+                <TabItem Header="Second">
+                    <TextBlock Text="Another tab page" Margin="8" />
+                </TabItem>
+            </TabControl>
+
+            <Menu>
+                <MenuItem Header="File">
+                    <MenuItem Header="Open" InputGesture="Ctrl+O" />
+                    <Separator />
+                    <MenuItem Header="Exit" />
+                </MenuItem>
+                <MenuItem Header="Help">
+                    <MenuItem Header="About" />
+                </MenuItem>
+            </Menu>
+        </StackPanel>
+    </ScrollViewer>
+
+</Window>

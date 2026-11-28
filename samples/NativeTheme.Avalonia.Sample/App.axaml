@@ -1,0 +1,12 @@
+<Application
+    x:Class="NativeTheme.Avalonia.Sample.App"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:native="clr-namespace:NativeTheme.Avalonia;assembly=NativeTheme.Avalonia"
+    RequestedThemeVariant="Light">
+
+    <Application.Styles>
+        <native:NativeTheme />
+    </Application.Styles>
+
+</Application>
