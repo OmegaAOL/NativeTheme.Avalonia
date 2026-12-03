@@ -2,6 +2,8 @@
 
 Avalonia styles that paint common controls with the current Windows UxTheme visual style. Uncovered controls fall through to Avalonia's `SimpleTheme`.
 
+<img width="1908" height="762" alt="image" src="https://github.com/user-attachments/assets/3107673d-5c81-4f71-8564-5532365c40c8" />
+
 Constructing the theme also installs a DirectWrite/GDI compatibility patch so text metrics and hinting match the native Windows rendering used by the controls.
 
 > Originally built for [Skymu](https://skymu.app).
